@@ -1,4 +1,4 @@
 # FIL
 Адаптивный одностраничный сайт для практических работ №3 и №4. На странице представлены услуги 3D-печати, работы, информация об авторе, отзывы, форма и часто задаваемые вопросы.
 
--Адрес сайта: https://ekaterinakud.github.io/FIL/?utm_source=chatgpt.com
+Адрес сайта: https://ekaterinakud.github.io/FIL/?utm_source=chatgpt.com
