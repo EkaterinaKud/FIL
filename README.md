@@ -1,8 +1,8 @@
 # FIL
 Адаптивный одностраничный сайт для практических работ №3 и №4. На странице представлены услуги 3D-печати, работы, информация об авторе, отзывы, форма и часто задаваемые вопросы.
 
-- [Адрес сайта:](https://ekaterinakud.github.io/Fil-3d-print/)
-- [макет Figma:](https://www.figma.com/design/73VqYRmg28pNvFe1BYOHfH/Untitled)
+- [Адрес сайта](https://ekaterinakud.github.io/Fil-3d-print/)
+- [макет Figma](https://www.figma.com/design/73VqYRmg28pNvFe1BYOHfH/Untitled)
 
 ## Компоненты
 
